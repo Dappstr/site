@@ -19,11 +19,12 @@ cards:
       isbn: "9781394193172",
       cover_url: "https://m.media-amazon.com/images/I/81qqfxAlzwL._SL1500_.jpg",
     }
-  - {  isbn: "9783967309003",
-       cover_url: "https://m.media-amazon.com/images/I/51nwwZ3q7iL._SL1233_.jpg",
+  - {
+      isbn: "9783967309003",
+      cover_url: "https://m.media-amazon.com/images/I/51nwwZ3q7iL._SL1233_.jpg",
     }
   - {
-       isbn: "9798386658595",
-       cover_url: "https://m.media-amazon.com/images/I/61NayCvSUsL._SL1233_.jpg",
+      isbn: "9798386658595",
+      cover_url: "https://m.media-amazon.com/images/I/61NayCvSUsL._SL1233_.jpg",
     }
   - { isbn: "9780137647842" }
