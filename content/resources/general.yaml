@@ -29,3 +29,6 @@ cards:
   - title: GCC and MSVC C++ Demangler
     path: https://www.demangler.com/
     description: Demangle IA-64 and MSVC assembly function naming conventions
+  - title: C++ Insights
+    path: https://cppinsights.io/
+    description: See the underlying structure and representation of the C++ code you write
